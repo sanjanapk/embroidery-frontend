@@ -23,7 +23,7 @@ function DashboardContent() {
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10">
         <div className="mb-7">
-          <h2 className="text-xl font-bold text-navy-800">Welcome back{user?.username ? `, ${user.username}` : ''}</h2>
+          <h2 className="text-xl font-bold text-navy-800">Welcome Back{user?.username ? `, ${user.username}` : ''}</h2>
           <p className="mt-1 text-sm text-slate-500">Pick a module to get started.</p>
         </div>
 
